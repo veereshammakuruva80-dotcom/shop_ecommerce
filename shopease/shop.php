@@ -1,0 +1,6 @@
+<?php $pageTitle="Shop"; include "includes/header.php"; ?>
+
+<section class="page-head"><div class="container"><h1>Shop</h1><p class="text-muted mb-0">Browse our complete collection.</p></div></section>
+<section class="section"><div class="container"><div class="filter-bar mb-4"><div class="row g-2"><div class="col-lg-4"><input id="searchInput" class="form-control" placeholder="Search products..."></div><div class="col-sm-4 col-lg-2"><select id="categoryFilter" class="form-select"><option value="">All Categories</option><option>Electronics</option><option>Fashion</option><option>Shoes</option><option>Beauty</option><option>Home & Kitchen</option><option>Accessories</option><option>Sports</option></select></div><div class="col-sm-4 col-lg-2"><select id="ratingFilter" class="form-select"><option value="">Any Rating</option><option value="4">4+ Stars</option><option value="4.5">4.5+ Stars</option></select></div><div class="col-sm-4 col-lg-3"><select id="sortFilter" class="form-select"><option value="">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="rating">Top Rated</option></select></div></div></div><div id="productGrid" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4"></div></div></section>
+
+<?php include "includes/footer.php"; ?>

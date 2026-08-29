@@ -1,0 +1,5 @@
+<?php $pageTitle="Register"; include "includes/header.php"; ?>
+
+<section class="auth-wrap"><div class="auth-card"><div class="text-center mb-4"><h2>Create your account</h2><p class="text-muted">Join ShopEase and start shopping.</p></div><form id="registerForm"><input id="regName" class="form-control mb-3" placeholder="Full Name" required><input id="regEmail" type="email" class="form-control mb-3" placeholder="Email Address" required><input id="regPhone" class="form-control mb-3" placeholder="Phone Number" minlength="10" required><input id="regPassword" type="password" class="form-control mb-3" placeholder="Password (6+ characters)" minlength="6" required><input id="regConfirm" type="password" class="form-control mb-3" placeholder="Confirm Password" required><label class="mb-3"><input id="terms" type="checkbox" required> I agree to the Terms & Conditions</label><button class="btn btn-primary w-100 py-2">Create Account</button></form><p class="text-center mt-4">Already have an account? <a href="login.php">Login</a></p></div></section>
+
+<?php include "includes/footer.php"; ?>

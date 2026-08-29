@@ -1,0 +1,5 @@
+<?php $pageTitle="Order Success"; include "includes/header.php"; ?>
+
+<section class="auth-wrap"><div class="auth-card text-center"><div class="display-3 text-success">✓</div><h1>Order Placed Successfully</h1><p class="text-muted">Thank you for shopping with ShopEase.</p><div id="successBox" class="dashboard-card text-start my-4"></div><div class="d-flex gap-2 justify-content-center"><a class="btn btn-primary" href="shop.php">Continue Shopping</a><a class="btn btn-outline-primary" href="orders.php">View My Orders</a></div></div></section><script>let o=getJSON('shopEaseLastOrder',null);if(o)document.getElementById('successBox').innerHTML=`<p><b>Order ID:</b> ${o.id}</p><p><b>Order Date:</b> ${o.date}</p><p><b>Payment:</b> ${o.payment}</p><h4>Total: ${money(o.total)}</h4>`</script>
+
+<?php include "includes/footer.php"; ?>

@@ -1,0 +1,6 @@
+<?php $pageTitle="Product"; include "includes/header.php"; ?>
+
+<?php require_once "data/products.php"; $id=(int)($_GET["id"]??1); $p=$products[$id-1]??$products[0]; ?>
+<section class="section"><div class="container"><div class="row g-5"><div class="col-lg-6"><img class="img-fluid rounded-4 shadow-sm" src="<?= $p["image"] ?>" alt="<?= htmlspecialchars($p["name"]) ?>"></div><div class="col-lg-6"><small class="text-muted"><?= $p["category"] ?></small><h1 class="mt-2"><?= htmlspecialchars($p["name"]) ?></h1><div class="stars fs-5">★ <?= $p["rating"] ?> <span class="text-muted fs-6">customer rating</span></div><div class="my-4"><span class="price fs-2">₹<?= number_format($p["price"]) ?></span> <del>₹<?= number_format($p["oldPrice"]) ?></del></div><p class="lead"><?= htmlspecialchars($p["description"]) ?></p><p><b>Stock:</b> <?= $p["stock"] ?> available</p><div class="d-flex gap-2 mt-4"><button class="btn btn-primary btn-lg" onclick="addToCart(<?= $p["id"] ?>)">Add to Cart</button><button class="btn btn-outline-danger btn-lg" onclick="toggleWish(<?= $p["id"] ?>)"><i class="bi bi-heart"></i></button></div><hr class="my-4"><h5>Specifications</h5><ul><li>Quality-tested product</li><li>Fast delivery available</li><li>Easy support and returns</li></ul></div></div></div></section>
+
+<?php include "includes/footer.php"; ?>

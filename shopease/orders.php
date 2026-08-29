@@ -1,0 +1,5 @@
+<?php $pageTitle="My Orders"; include "includes/header.php"; ?>
+
+<section class="page-head"><div class="container"><h1>My Orders</h1></div></section><section class="section"><div class="container"><div id="ordersBox"></div></div></section><script>document.addEventListener('DOMContentLoaded',()=>{if(!requireLogin())return;let o=getJSON('shopEaseOrders',[]),b=document.getElementById('ordersBox');b.innerHTML=o.length?o.map(x=>`<div class="dashboard-card mb-3"><div class="d-flex justify-content-between"><b>${x.id}</b><span class="badge text-bg-success">${x.status}</span></div><hr><p>${x.date}</p><h5>${money(x.total)}</h5><small>${x.payment}</small></div>`).join(''):'<div class="empty-box text-center"><h3>No orders yet</h3><a class="btn btn-primary" href="shop.php">Shop Now</a></div>'})</script>
+
+<?php include "includes/footer.php"; ?>
